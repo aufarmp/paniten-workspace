@@ -1,0 +1,14 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/telemetry-core",
+    "crates/game-mlbb",
+    "crates/web-desk",
+]
+
+[workspace.lints.clippy]
+unwrap_used = "deny"
+expect_used = "deny"
+panic = "deny"
+todo = "warn"
+unimplemented = "warn"

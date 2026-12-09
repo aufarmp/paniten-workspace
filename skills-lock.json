@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "skills": {
+    "antislop": {
+      "source": "miqdadbadjuber/anti-slop",
+      "sourceType": "github",
+      "skillPath": "skills/antislop/SKILL.md",
+      "computedHash": "9f3b4a6e0cb480c175a6bbf3cd47fee29d2dd5017b9cb30897172e5cf3a526e6"
+    },
+    "antislop-code": {
+      "source": "miqdadbadjuber/anti-slop",
+      "sourceType": "github",
+      "skillPath": "skills/antislop-code/SKILL.md",
+      "computedHash": "9129edee85f7f113918ce92b7af4a8687a9329efa3ed55b91a6212ce169f7517"
+    },
+    "antislop-copywriting": {
+      "source": "miqdadbadjuber/anti-slop",
+      "sourceType": "github",
+      "skillPath": "skills/antislop-copywriting/SKILL.md",
+      "computedHash": "d4fddcaf6879ad5a1e50da4a9e9c7f45a57093a7e37060e4682c5df447a625d6"
+    },
+    "antislop-human": {
+      "source": "miqdadbadjuber/anti-slop",
+      "sourceType": "github",
+      "skillPath": "skills/antislop-human/SKILL.md",
+      "computedHash": "b6915e42b5c7305bcb10a298ef2664790f54b78224c02e240da8c55c71c2f114"
+    },
+    "antislop-layoutmobile": {
+      "source": "miqdadbadjuber/anti-slop",
+      "sourceType": "github",
+      "skillPath": "skills/antislop-layoutmobile/SKILL.md",
+      "computedHash": "d04b8214794c880f80ec575714448c3e8a6e27505cd9df166d964d52c3c6c454"
+    },
+    "antislop-pixel": {
+      "source": "miqdadbadjuber/anti-slop",
+      "sourceType": "github",
+      "skillPath": "skills/antislop-pixel/SKILL.md",
+      "computedHash": "bbcae909961f101a7ba5c6f2408c406771401980b643e73385dee9a8407fe29d"
+    },
+    "antislop-ui": {
+      "source": "miqdadbadjuber/anti-slop",
+      "sourceType": "github",
+      "skillPath": "skills/antislop-ui/SKILL.md",
+      "computedHash": "98a11af0d0f1718ab2c03240d11629c5a9624a0895b3379c6083755ea460ad8a"
+    },
+    "async-rust": {
+      "source": "rewrite-rs/skills",
+      "sourceType": "github",
+      "skillPath": "skills/rust/async-rust/SKILL.md",
+      "computedHash": "0b81e6db09f879349a5078f2cbb579884fdd8d7cec60556a3b8b22b34b082dae"
+    },
+    "frontend-design": {
+      "source": "anthropics/skills",
+      "sourceType": "github",
+      "skillPath": "skills/frontend-design/SKILL.md",
+      "computedHash": "106acf230014cbb43ca34e6410371321b56ca742f9ee0442e8ec05bf02eb0384"
+    },
+    "idiomatic-rust": {
+      "source": "rewrite-rs/skills",
+      "sourceType": "github",
+      "skillPath": "skills/rust/idiomatic-rust/SKILL.md",
+      "computedHash": "3146df14142e996a9877d2e28665d5d0814cc7877d1112b8f0f531a7ab8c99b5"
+    },
+    "ownership-not-clone": {
+      "source": "rewrite-rs/skills",
+      "sourceType": "github",
+      "skillPath": "skills/rust/ownership-not-clone/SKILL.md",
+      "computedHash": "8c1d66989d66210d5b69ad2de464fb2fdb520973876bcd1ffcbe839b2ae76236"
+    },
+    "rust-code-review": {
+      "source": "rewrite-rs/skills",
+      "sourceType": "github",
+      "skillPath": "skills/workflow/rust-code-review/SKILL.md",
+      "computedHash": "0de37755c2bc5caa51a7fe21a5f1db12dca8512fe5cb8a40053dafbef0e6bb75"
+    },
+    "rust-dev": {
+      "source": "kerryhatcher/rusty-dev",
+      "sourceType": "github",
+      "skillPath": "skills/rust-dev/SKILL.md",
+      "computedHash": "6fdd3a72fe9bfaedfb7d63ebef7f3e23c4e23f1d7895f8b0e2ff063ff6110c6d"
+    },
+    "rust-errors": {
+      "source": "rewrite-rs/skills",
+      "sourceType": "github",
+      "skillPath": "skills/rust/rust-errors/SKILL.md",
+      "computedHash": "d82ebdcc86719e8c10e4323595424303c842514f30cb33071ac506d5e115f18a"
+    },
+    "rust-skills": {
+      "source": "leonardomso/rust-skills",
+      "sourceType": "github",
+      "skillPath": "SKILL.md",
+      "computedHash": "55e147441d0a19941fb8c62f0ecfb3e24a8bc6433d3b56627d951bb6a8089bf0"
+    },
+    "rust-web-api": {
+      "source": "kerryhatcher/rusty-dev",
+      "sourceType": "github",
+      "skillPath": "skills/rust-web-api/SKILL.md",
+      "computedHash": "e4f3b5c540435d8f10a1c0be4c290ac97665546b9cfc935d5e8988cdd26284d3"
+    },
+    "type-driven-design": {
+      "source": "rewrite-rs/skills",
+      "sourceType": "github",
+      "skillPath": "skills/rust/type-driven-design/SKILL.md",
+      "computedHash": "f769985eed32ff29d086d03a9073cabfd94b7d96f91ed5c6b33b84184df9bc5c"
+    }
+  }
+}

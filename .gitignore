@@ -1,0 +1,20 @@
+# Rust build artifacts
+target/
+
+# Third-party agent skills (tracked via skills-lock.json)
+.agents/
+.claude/
+
+# Local test media & CV models
+fixtures/*
+!fixtures/.gitkeep
+models/
+*.onnx
+
+# Local databases, secrets & OS metadata
+*.db
+*.sqlite
+.env
+.env.*
+Thumbs.db
+.DS_Store

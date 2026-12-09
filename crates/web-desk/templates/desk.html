@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PANITEN — Tactical Telemetry Desk</title>
+  <link rel="stylesheet" href="/static/app.css" />
+  <script src="/static/htmx.min.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark">PANITEN</span>
+      <span class="brand-sub">Tactical Telemetry &amp; Review Desk</span>
+    </div>
+    <span class="mono-num" style="font-size: 0.75rem; color: var(--muted);">ADAPTER: {{ active_game }}</span>
+  </header>
+
+  <main class="workbench">
+    <section class="panel">
+      <div class="panel-label">Ingestion Mode // Dual-Track Ready</div>
+      <p style="font-size: 0.9rem;">Load a local <code class="mono-num">MatchRecord</code> JSON from a private scrim or attach a YouTube VOD ID for timestamped pro-match review.</p>
+    </section>
+  </main>
+</body>
+</html>

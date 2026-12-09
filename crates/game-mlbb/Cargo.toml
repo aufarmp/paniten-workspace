@@ -1,0 +1,11 @@
+[package]
+name = "game-mlbb"
+version = "0.1.0"
+edition = "2024"
+
+[lints]
+workspace = true
+
+[dependencies]
+telemetry-core = { version = "0.1.0", path = "../telemetry-core" }
+thiserror = "2.0.21"
